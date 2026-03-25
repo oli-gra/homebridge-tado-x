@@ -1,0 +1,35 @@
+{
+  "name": "homebridge-tado-x",
+  "version": "1.0.0",
+  "description": "Homebridge plugin for Tado X smart heating using the hops.tado.com API",
+  "main": "src/index.js",
+  "scripts": {
+    "lint": "eslint src/"
+  },
+  "keywords": [
+    "homebridge-plugin",
+    "tado",
+    "tado-x",
+    "homekit",
+    "smart-home",
+    "heating",
+    "thermostat"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/homebridge-tado-x"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/homebridge-tado-x/issues"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/homebridge-tado-x#readme",
+  "engines": {
+    "homebridge": ">=1.6.0",
+    "node": ">=18.0.0"
+  },
+  "peerDependencies": {
+    "homebridge": ">=1.6.0"
+  }
+}

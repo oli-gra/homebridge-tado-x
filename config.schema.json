@@ -1,0 +1,35 @@
+{
+  "pluginAlias": "TadoX",
+  "pluginType": "platform",
+  "singular": true,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "title": "Name",
+        "type": "string",
+        "default": "Tado X",
+        "required": true
+      },
+      "homeId": {
+        "title": "Home ID",
+        "type": "number",
+        "required": true,
+        "description": "Your Tado home ID. Find it by logging in at app.tado.com and checking the number in the URL."
+      },
+      "tokenPath": {
+        "title": "Token Storage Path",
+        "type": "string",
+        "description": "Path to store OAuth tokens. Defaults to tado_tokens.json in your Homebridge storage directory.",
+        "placeholder": "/var/lib/homebridge/tado_tokens.json"
+      },
+      "pollInterval": {
+        "title": "Poll Interval (seconds)",
+        "type": "number",
+        "default": 300,
+        "minimum": 60,
+        "description": "How often to poll the Tado API for updates. Minimum 60s recommended to avoid rate limits."
+      }
+    }
+  }
+}
